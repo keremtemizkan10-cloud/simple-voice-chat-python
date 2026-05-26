@@ -28,14 +28,15 @@ Installation
 Install dependencies:
 
 pip install -r requirements.txt
-Running the Server
-python server.py
-Running the Client
-python client.py
-Notes
-Multiple clients are required for full voice chat testing.
-Headphones are recommended to avoid audio feedback.
-For LAN usage, replace 127.0.0.1 with the server machine's local IP address.
+
+Running the Server:
+python server.py 
+
+Running the Client:
+python client.py 
+
+Notes: Multiple clients are required for full voice chat testing. Headphones are recommended to avoid audio feedback. For LAN usage, replace 127.0.0.1 with the server machine's local IP address.
+
 Project Topic
 
 Simple Voice Chat in Python
